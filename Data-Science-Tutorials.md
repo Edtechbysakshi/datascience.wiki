@@ -1,6 +1,6 @@
 # Understanding Natural Language Generation
 
-Natural Language Generation in AI is focused on the process of converting structured data or information into human-readable text. It aims to generate text that is indistinguishable from what a human might produce. NLG systems leverage computational algorithms and techniques to analyze data and generate natural language output. These systems make use of [Machine Learning](https://www.almabetter.com/bytes/tutorials/data-science) to learn patterns, context, and relationships within the data, enabling them to generate meaningful and coherent text.
+Natural Language Generation in AI is focused on the process of converting structured data or information into human-readable text. It aims to generate text that is indistinguishable from what a human might produce. NLG systems leverage computational algorithms and techniques to analyze data and generate natural language output. These systems make use of [[Machine Learning](https://www.almabetter.com/bytes/tutorials/data-science/introduction-to-machine-learning)] to learn patterns, context, and relationships within the data, enabling them to generate meaningful and coherent text.
 
 ## How does NLG Work?
 
